@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two memory loops merging into one">
+  <defs>
+    <linearGradient id="xg-ring" x1="6" y1="8" x2="30" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FC3BD"/>
+      <stop offset="1" stop-color="#4F7FE0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="13.2" cy="18" r="6.8" fill="#4FC3BD" fill-opacity=".16" stroke="url(#xg-ring)" stroke-width="2.4"/>
+  <circle cx="22.8" cy="18" r="6.8" fill="#4F7FE0" fill-opacity=".18" stroke="url(#xg-ring)" stroke-width="2.4"/>
+  <circle cx="18" cy="18" r="2.15" fill="#EBAE4B"/>
+</svg>
