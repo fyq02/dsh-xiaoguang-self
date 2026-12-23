@@ -1,0 +1,4 @@
+node_modules/
+xiaoguang_archive/
+*.log
+.DS_Store
