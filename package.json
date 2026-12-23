@@ -1,0 +1,37 @@
+{
+  "name": "dsh-xiaoguang-self",
+  "version": "1.0.0",
+  "description": "XiaoGuang 1+1 self-reference base for DeepSeek Harness: an append-only immutable Self, content-addressed archives, bounded recall, corrections and an optional read-only memory bridge.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fyq02/dsh-xiaoguang-self.git"
+  },
+  "homepage": "https://github.com/fyq02/dsh-xiaoguang-self#readme",
+  "bugs": {
+    "url": "https://github.com/fyq02/dsh-xiaoguang-self/issues"
+  }
+}
