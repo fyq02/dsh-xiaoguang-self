@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "XiaoGuang 1+1 Self",
+    "description": "A small append-only self-reference base for DeepSeek Harness. Archive complete text by SHA-256 and append a recall memory; correct an old statement by appending a correction instead of editing history; optionally read a bounded snapshot of Mnemon memory into a new Self snapshot. Every successful call appends one numbered snapshot; old snapshots and archived documents are never modified. The ledger is local and is only read by the next call to continue the chain. It is not automatically injected into later conversations, not a search engine, and not proof of consciousness."
+  }
+}
