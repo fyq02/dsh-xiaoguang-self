@@ -1,0 +1,4 @@
+- insert:
+    - id: xiaoguang-self
+      name: 'dsh-xiaoguang-self'
+      config: {}
